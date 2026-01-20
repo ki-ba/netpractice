@@ -22,5 +22,5 @@ I also used the [IP Subnet Calculator](https://www.calculator.net/ip-subnet-calc
 
 ## Submission details
 
-There are supposed to be 10 exported configurations in the `configs/` folder.
+There are supposed to be 10 exported configurations in the `config/` folder.
 Each configuration is a JSON file containing the subnetted network configuration.
